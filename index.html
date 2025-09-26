@@ -1,0 +1,1927 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ilmefalah - Empowering Communities Through Knowledge & Growth. Join our mission to transform lives through education and community development.">
+    <meta name="keywords" content="education, community development, NGO, knowledge, empowerment, volunteering">
+    <title>Ilmefalah - Empowering Communities Through Knowledge & Growth</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-navy: #1e3a8a;
+            --primary-emerald: #10b981;
+            --gradient-primary: linear-gradient(135deg, #1e3a8a, #10b981);
+            --gradient-light: linear-gradient(135deg, #3b82f6, #06d6a0);
+            --text-dark: #1f2937;
+            --text-light: #6b7280;
+            --bg-light: #f8fafc;
+            --bg-white: #ffffff;
+            --border-light: #e5e7eb;
+            --shadow-soft: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --shadow-medium: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            --shadow-large: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--text-dark);
+            background-color: var(--bg-white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        h1 { font-size: clamp(2.5rem, 5vw, 4rem); }
+        h2 { font-size: clamp(2rem, 4vw, 3rem); }
+        h3 { font-size: clamp(1.5rem, 3vw, 2rem); }
+        h4 { font-size: 1.5rem; }
+        h5 { font-size: 1.25rem; }
+        h6 { font-size: 1.125rem; }
+
+        p {
+            margin-bottom: 1rem;
+            font-size: 1.125rem;
+            color: var(--text-light);
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes scaleIn {
+            from {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Utility Classes */
+        .fade-in-up { animation: fadeInUp 0.8s ease-out forwards; }
+        .fade-in-left { animation: fadeInLeft 0.8s ease-out forwards; }
+        .fade-in-right { animation: fadeInRight 0.8s ease-out forwards; }
+        .scale-in { animation: scaleIn 0.6s ease-out forwards; }
+        .float { animation: float 3s ease-in-out infinite; }
+        .pulse { animation: pulse 2s infinite; }
+
+        .gradient-text {
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 50px;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            font-size: 1.125rem;
+            text-decoration: none;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary {
+            background: var(--gradient-primary);
+            color: white;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-large);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--primary-navy);
+            border: 2px solid var(--primary-navy);
+        }
+
+        .btn-secondary:hover {
+            background: var(--primary-navy);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        /* Page Transition */
+        .page {
+            display: none;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: var(--transition-smooth);
+        }
+
+        .page.active {
+            display: block;
+            opacity: 1;
+            transform: translateY(0);
+            animation: fadeInUp 0.6s ease-out;
+        }
+
+        /* Header */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 0;
+            transition: var(--transition-smooth);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 800;
+            font-size: 1.75rem;
+            color: var(--primary-navy);
+            text-decoration: none;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--gradient-primary);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.25rem;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-link {
+            position: relative;
+            color: var(--text-dark);
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition-smooth);
+            padding: 0.5rem 0;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gradient-primary);
+            transition: var(--transition-smooth);
+        }
+
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        .nav-link:hover {
+            color: var(--primary-emerald);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--text-dark);
+            cursor: pointer;
+        }
+
+        /* Main Content */
+        .main-content {
+            margin-top: 80px;
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #f8fafc 0%, #e0f2fe 100%);
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(30, 58, 138, 0.1), rgba(16, 185, 129, 0.1));
+            background-size: 400% 400%;
+            animation: gradientShift 8s ease infinite;
+        }
+
+        .hero-shapes {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            overflow: hidden;
+        }
+
+        .hero-shape {
+            position: absolute;
+            border-radius: 50%;
+            background: linear-gradient(135deg, rgba(30, 58, 138, 0.1), rgba(16, 185, 129, 0.1));
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .hero-shape:nth-child(1) {
+            width: 300px;
+            height: 300px;
+            top: 10%;
+            left: 10%;
+            animation-delay: 0s;
+        }
+
+        .hero-shape:nth-child(2) {
+            width: 200px;
+            height: 200px;
+            top: 60%;
+            right: 10%;
+            animation-delay: 2s;
+        }
+
+        .hero-shape:nth-child(3) {
+            width: 150px;
+            height: 150px;
+            bottom: 20%;
+            left: 20%;
+            animation-delay: 4s;
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            text-align: center;
+            position: relative;
+            z-index: 10;
+        }
+
+        .hero h1 {
+            margin-bottom: 2rem;
+            opacity: 0;
+            animation: fadeInUp 1s ease-out 0.5s forwards;
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            margin-bottom: 3rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            opacity: 0;
+            animation: fadeInUp 1s ease-out 1s forwards;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            opacity: 0;
+            animation: fadeInUp 1s ease-out 1.5s forwards;
+        }
+
+        /* Section Styles */
+        .section {
+            padding: 6rem 0;
+            position: relative;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2 {
+            margin-bottom: 1rem;
+        }
+
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-image {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow-medium);
+        }
+
+        .about-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: var(--gradient-primary);
+            opacity: 0.1;
+            z-index: 1;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+        }
+
+        /* Programs Grid */
+        .programs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .program-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: var(--shadow-soft);
+            transition: var(--transition-smooth);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .program-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: var(--gradient-light);
+            opacity: 0.05;
+            transition: var(--transition-smooth);
+        }
+
+        .program-card:hover::before {
+            left: 0;
+        }
+
+        .program-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-large);
+        }
+
+        .program-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--gradient-primary);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            transition: var(--transition-bounce);
+        }
+
+        .program-card:hover .program-icon {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        /* Impact Section */
+        .impact-section {
+            background: var(--gradient-primary);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .impact-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="50" cy="50" r="1" fill="rgba(255,255,255,0.1)"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+            opacity: 0.3;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 3rem;
+            margin-top: 3rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 4rem;
+            font-weight: 800;
+            font-family: 'Poppins', sans-serif;
+            margin-bottom: 0.5rem;
+            opacity: 0;
+        }
+
+        .stat-label {
+            font-size: 1.25rem;
+            opacity: 0.9;
+        }
+
+        /* Testimonials */
+        .testimonials-section {
+            background: var(--bg-light);
+        }
+
+        .testimonial-container {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .testimonial-slider {
+            overflow: hidden;
+            border-radius: 20px;
+        }
+
+        .testimonial-track {
+            display: flex;
+            transition: transform 0.6s ease;
+        }
+
+        .testimonial-item {
+            min-width: 100%;
+            background: white;
+            padding: 3rem;
+            text-align: center;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .testimonial-content {
+            font-size: 1.25rem;
+            font-style: italic;
+            margin-bottom: 2rem;
+            color: var(--text-light);
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        .author-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: var(--gradient-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+            font-size: 1.5rem;
+        }
+
+        .testimonial-controls {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            margin-top: 2rem;
+        }
+
+        .control-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--border-light);
+            cursor: pointer;
+            transition: var(--transition-smooth);
+        }
+
+        .control-dot.active {
+            background: var(--primary-emerald);
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, var(--text-dark), var(--primary-navy));
+            color: white;
+            text-align: center;
+        }
+
+        /* Form Styles */
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid var(--border-light);
+            border-radius: 12px;
+            font-size: 1rem;
+            transition: var(--transition-smooth);
+            background: white;
+        }
+
+        .form-input:focus {
+            outline: none;
+            border-color: var(--primary-emerald);
+            box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.1);
+        }
+
+        .form-textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--text-dark);
+            color: white;
+            padding: 4rem 0 2rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h4 {
+            margin-bottom: 1rem;
+            color: white;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: var(--transition-smooth);
+        }
+
+        .footer-links a:hover {
+            color: var(--primary-emerald);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-link {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: var(--transition-smooth);
+        }
+
+        .social-link:hover {
+            background: var(--primary-emerald);
+            transform: translateY(-2px);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 2rem;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: white;
+                flex-direction: column;
+                padding: 2rem;
+                box-shadow: var(--shadow-medium);
+                gap: 1rem;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .about-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .programs-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 2rem;
+            }
+
+            .stat-number {
+                font-size: 2.5rem;
+            }
+
+            .section {
+                padding: 4rem 0;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 1rem;
+            }
+
+            .hero {
+                padding: 2rem 0;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .btn {
+                padding: 0.875rem 1.5rem;
+                font-size: 1rem;
+            }
+        }
+
+        /* Loading Animation */
+        .loading {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease;
+        }
+
+        .loading.hidden {
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .loading-spinner {
+            width: 50px;
+            height: 50px;
+            border: 4px solid var(--border-light);
+            border-top: 4px solid var(--primary-emerald);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Modal Styles */
+        .modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 2000;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition-smooth);
+        }
+
+        .modal.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .modal-content {
+            background: white;
+            padding: 2rem;
+            border-radius: 20px;
+            max-width: 600px;
+            width: 90%;
+            max-height: 80vh;
+            overflow-y: auto;
+            transform: scale(0.8);
+            transition: var(--transition-smooth);
+        }
+
+        .modal.active .modal-content {
+            transform: scale(1);
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+
+        .modal-close {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--text-light);
+            transition: var(--transition-smooth);
+        }
+
+        .modal-close:hover {
+            color: var(--text-dark);
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading" id="loading">
+        <div class="loading-spinner"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#" class="logo" onclick="showPage('home')">
+                <div class="logo-icon">
+                    <i class="fas fa-book"></i>
+                </div>
+                Ilmefalah
+            </a>
+            
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#" class="nav-link active" onclick="showPage('home')">Home</a></li>
+                    <li><a href="#" class="nav-link" onclick="showPage('about')">About</a></li>
+                    <li><a href="#" class="nav-link" onclick="showPage('programs')">Programs</a></li>
+                    <li><a href="#" class="nav-link" onclick="showPage('join')">Join Us</a></li>
+                    <li><a href="#" class="nav-link" onclick="showPage('contact')">Contact</a></li>
+                </ul>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Page -->
+        <div class="page active" id="home">
+            <!-- Hero Section -->
+            <section class="hero">
+                <div class="hero-bg"></div>
+                <div class="hero-shapes">
+                    <div class="hero-shape"></div>
+                    <div class="hero-shape"></div>
+                    <div class="hero-shape"></div>
+                </div>
+                <div class="hero-content">
+                    <h1>Empowering Communities Through <span class="gradient-text">Knowledge & Growth</span></h1>
+                    <p>Building bridges to education, fostering community development, and creating lasting positive change in lives across the globe.</p>
+                    <div class="hero-buttons">
+                        <a href="#" class="btn btn-primary" onclick="showPage('join')">
+                            <i class="fas fa-users"></i>
+                            <span style="margin-left: 0.5rem;">Join Now</span>
+                        </a>
+                        <a href="#" class="btn btn-secondary">
+                            <i class="fas fa-play"></i>
+                            <span style="margin-left: 0.5rem;">Watch Our Story</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section class="section" id="homeAbout">
+                <div class="container">
+                    <div class="about-content">
+                        <div class="about-text">
+                            <h2>Our Mission is <span class="gradient-text">Simple Yet Powerful</span></h2>
+                            <p>At Ilmefalah, we believe that education is the cornerstone of human progress. Our organization is dedicated to breaking down barriers to learning and creating opportunities for individuals and communities to thrive.</p>
+                            <p>Through innovative programs, community partnerships, and unwavering commitment, we're building a world where knowledge empowers every person to reach their full potential.</p>
+                            <a href="#" class="btn btn-primary" onclick="showPage('about')">Learn More About Us</a>
+                        </div>
+                        <div class="about-image">
+                            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Education and community">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Programs Section -->
+            <section class="section" style="background: var(--bg-light);">
+                <div class="container">
+                    <div class="section-header">
+                        <h2>Our <span class="gradient-text">Impact Programs</span></h2>
+                        <p>Comprehensive initiatives designed to create lasting change in education, community development, and personal growth.</p>
+                    </div>
+                    <div class="programs-grid">
+                        <div class="program-card" onclick="openProgramModal('education')">
+                            <div class="program-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <h3>Educational Support</h3>
+                            <p>Providing quality education resources and scholarships to underprivileged students across communities.</p>
+                        </div>
+                        <div class="program-card" onclick="openProgramModal('community')">
+                            <div class="program-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <h3>Community Development</h3>
+                            <p>Building stronger communities through skill development, leadership training, and empowerment programs.</p>
+                        </div>
+                        <div class="program-card" onclick="openProgramModal('career')">
+                            <div class="program-icon">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <h3>Career Guidance</h3>
+                            <p>Mentoring and career counseling services to help individuals achieve their professional goals.</p>
+                        </div>
+                        <div class="program-card" onclick="openProgramModal('welfare')">
+                            <div class="program-icon">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <h3>Welfare & Support</h3>
+                            <p>Comprehensive welfare programs addressing basic needs and providing emergency assistance to families.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Impact Section -->
+            <section class="section impact-section">
+                <div class="container">
+                    <div class="section-header">
+                        <h2>Our Impact in Numbers</h2>
+                        <p>Real results that demonstrate our commitment to creating positive change.</p>
+                    </div>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="5000">0</div>
+                            <div class="stat-label">Students Supported</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="250">0</div>
+                            <div class="stat-label">Communities Reached</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="95">0</div>
+                            <div class="stat-label">Success Rate %</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="1500">0</div>
+                            <div class="stat-label">Active Volunteers</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Testimonials Section -->
+            <section class="section testimonials-section">
+                <div class="container">
+                    <div class="section-header">
+                        <h2>Stories of <span class="gradient-text">Transformation</span></h2>
+                        <p>Hear from those whose lives have been touched by our programs.</p>
+                    </div>
+                    <div class="testimonial-container">
+                        <div class="testimonial-slider">
+                            <div class="testimonial-track" id="testimonialTrack">
+                                <div class="testimonial-item">
+                                    <div class="testimonial-content">
+                                        "Ilmefalah transformed my life by providing me with educational opportunities I never thought possible. Their support helped me pursue my dreams in engineering."
+                                    </div>
+                                    <div class="testimonial-author">
+                                        <div class="author-avatar">F</div>
+                                        <div>
+                                            <div style="font-weight: 600; color: var(--text-dark);">Fatima Ahmed</div>
+                                            <div style="font-size: 0.9rem; color: var(--text-light);">Program Graduate</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="testimonial-item">
+                                    <div class="testimonial-content">
+                                        "The community development programs have brought our neighborhood together. We've seen remarkable improvements in literacy and employment rates."
+                                    </div>
+                                    <div class="testimonial-author">
+                                        <div class="author-avatar">M</div>
+                                        <div>
+                                            <div style="font-weight: 600; color: var(--text-dark);">Mohammed Hassan</div>
+                                            <div style="font-size: 0.9rem; color: var(--text-light);">Community Leader</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="testimonial-item">
+                                    <div class="testimonial-content">
+                                        "Being part of Ilmefalah's mission has been incredibly rewarding. The impact we make together is truly life-changing for countless families."
+                                    </div>
+                                    <div class="testimonial-author">
+                                        <div class="author-avatar">A</div>
+                                        <div>
+                                            <div style="font-weight: 600; color: var(--text-dark);">Aisha Khan</div>
+                                            <div style="font-size: 0.9rem; color: var(--text-light);">Volunteer Coordinator</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-controls">
+                            <div class="control-dot active" onclick="goToSlide(0)"></div>
+                            <div class="control-dot" onclick="goToSlide(1)"></div>
+                            <div class="control-dot" onclick="goToSlide(2)"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CTA Section -->
+            <section class="section cta-section">
+                <div class="container">
+                    <h2>Ready to Make a Difference?</h2>
+                    <p>Join thousands of changemakers who are transforming communities through education and empowerment.</p>
+                    <div class="hero-buttons" style="margin-top: 2rem;">
+                        <a href="#" class="btn btn-primary" onclick="showPage('join')">
+                            <i class="fas fa-users"></i>
+                            <span style="margin-left: 0.5rem;">Join Our Mission</span>
+                        </a>
+                        <a href="#" class="btn btn-secondary" style="background: white; color: var(--primary-navy);">
+                            <i class="fas fa-envelope"></i>
+                            <span style="margin-left: 0.5rem;">Stay Updated</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- About Page -->
+        <div class="page" id="about">
+            <section class="section" style="padding-top: 8rem;">
+                <div class="container">
+                    <div class="section-header">
+                        <h1>About <span class="gradient-text">Ilmefalah</span></h1>
+                        <p>Learn more about our journey, vision, and the dedicated team behind our mission.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="container">
+                    <div class="about-content">
+                        <div class="about-text">
+                            <h2>Our Story</h2>
+                            <p>Founded in 2018, Ilmefalah began as a small initiative by a group of passionate educators and community leaders who recognized the transformative power of education. What started as local tutoring sessions has grown into a comprehensive organization serving communities across 15+ countries.</p>
+                            <p>Our name "Ilmefalah" combines "Ilm" (knowledge) and "Falah" (success/prosperity), reflecting our core belief that knowledge is the pathway to both individual and collective prosperity.</p>
+                            <h3>Our Vision</h3>
+                            <p>A world where every individual has access to quality education and the opportunity to reach their full potential, regardless of their background or circumstances.</p>
+                            <h3>Our Values</h3>
+                            <ul style="color: var(--text-light); margin-left: 1rem;">
+                                <li>Inclusivity and equal access to education</li>
+                                <li>Community-centered approach</li>
+                                <li>Sustainable and long-term impact</li>
+                                <li>Transparency and accountability</li>
+                                <li>Innovation in educational methods</li>
+                            </ul>
+                        </div>
+                        <div class="about-image">
+                            <img src="https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Team collaboration">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" style="background: var(--bg-light);">
+                <div class="container">
+                    <div class="section-header">
+                        <h2>Our Leadership Team</h2>
+                        <p>Meet the passionate individuals driving our mission forward.</p>
+                    </div>
+                    <div class="programs-grid">
+                        <div class="program-card">
+                            <div class="program-icon">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <h3>Dr. Sarah Ahmed</h3>
+                            <p>Founder & CEO</p>
+                            <p style="font-size: 0.9rem;">Former UNESCO education advisor with 15+ years in international development.</p>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <h3>Prof. Hassan Ali</h3>
+                            <p>Director of Programs</p>
+                            <p style="font-size: 0.9rem;">Educational psychologist specializing in community-based learning initiatives.</p>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h3>Maria Rodriguez</h3>
+                            <p>Operations Manager</p>
+                            <p style="font-size: 0.9rem;">Expert in non-profit management with a background in international relations.</p>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-icon">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <h3>Ahmed Osman</h3>
+                            <p>Community Outreach</p>
+                            <p style="font-size: 0.9rem;">Community organizer with deep roots in grassroots development work.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Timeline Section -->
+            <section class="section">
+                <div class="container">
+                    <div class="section-header">
+                        <h2>Our <span class="gradient-text">Journey</span></h2>
+                        <p>Key milestones in our mission to empower communities through education.</p>
+                    </div>
+                    <div style="max-width: 800px; margin: 0 auto;">
+                        <div style="border-left: 4px solid var(--primary-emerald); padding-left: 2rem; margin-left: 2rem;">
+                            <div style="margin-bottom: 3rem; position: relative;">
+                                <div style="position: absolute; left: -2.75rem; top: 0.5rem; width: 1.5rem; height: 1.5rem; background: var(--primary-emerald); border-radius: 50%;"></div>
+                                <h4>2018 - Foundation</h4>
+                                <p>Ilmefalah was founded with the first educational support program in local communities.</p>
+                            </div>
+                            <div style="margin-bottom: 3rem; position: relative;">
+                                <div style="position: absolute; left: -2.75rem; top: 0.5rem; width: 1.5rem; height: 1.5rem; background: var(--primary-emerald); border-radius: 50%;"></div>
+                                <h4>2019 - Regional Expansion</h4>
+                                <p>Extended our reach to 5 countries, establishing partnerships with local organizations.</p>
+                            </div>
+                            <div style="margin-bottom: 3rem; position: relative;">
+                                <div style="position: absolute; left: -2.75rem; top: 0.5rem; width: 1.5rem; height: 1.5rem; background: var(--primary-emerald); border-radius: 50%;"></div>
+                                <h4>2021 - Digital Innovation</h4>
+                                <p>Launched our online learning platform, reaching students during the global pandemic.</p>
+                            </div>
+                            <div style="margin-bottom: 3rem; position: relative;">
+                                <div style="position: absolute; left: -2.75rem; top: 0.5rem; width: 1.5rem; height: 1.5rem; background: var(--primary-emerald); border-radius: 50%;"></div>
+                                <h4>2023 - Major Milestone</h4>
+                                <p>Reached 5,000 students supported and expanded to 15+ countries worldwide.</p>
+                            </div>
+                            <div style="position: relative;">
+                                <div style="position: absolute; left: -2.75rem; top: 0.5rem; width: 1.5rem; height: 1.5rem; background: var(--primary-navy); border-radius: 50%;"></div>
+                                <h4>2025 - Future Vision</h4>
+                                <p>Aiming to support 10,000+ students and establish permanent learning centers globally.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Programs Page -->
+        <div class="page" id="programs">
+            <section class="section" style="padding-top: 8rem;">
+                <div class="container">
+                    <div class="section-header">
+                        <h1>Our <span class="gradient-text">Programs</span></h1>
+                        <p>Comprehensive initiatives designed to create lasting change in communities worldwide.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="container">
+                    <div class="programs-grid" style="grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));">
+                        <div class="program-card" onclick="openProgramModal('education')">
+                            <div class="program-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <h3>Educational Support</h3>
+                            <p>Our flagship program providing comprehensive educational resources, scholarships, and learning opportunities to underserved communities.</p>
+                            <div style="margin-top: 1rem;">
+                                <div style="display: inline-block; background: rgba(16, 185, 129, 0.1); color: var(--primary-emerald); padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.875rem; margin-right: 0.5rem;">Scholarships</div>
+                                <div style="display: inline-block; background: rgba(16, 185, 129, 0.1); color: var(--primary-emerald); padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.875rem; margin-right: 0.5rem;">Tutoring</div>
+                                <div style="display: inline-block; background: rgba(16, 185, 129, 0.1); color: var(--primary-emerald); padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.875rem;">Resources</div>
+                            </div>
+                        </div>
+
+                        <div class="program-card" onclick="openProgramModal('community')">
+                            <div class="program-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <h3>Community Development</h3>
+                            <p>Building stronger communities through skill development workshops, leadership training, and sustainable development initiatives.</p>
+                            <div style="margin-top: 1rem;">
+                                <div style="display: inline-block; background: rgba(30, 58, 138, 0.1); color: var(--primary-navy); padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.875rem; margin-right: 0.5rem;">Skills Training</div>
+                                <div style="display: inline-block; background: rgba(30, 58, 138, 0.1); color: var(--primary-navy); padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.875rem; margin-right: 0.5rem;">Leadership</div>
+                                <div style="display: inline-block; background: rgba(30, 58, 138, 0.1); color: var(--primary-navy); padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.875rem;">Sustainability</div>
+                            </div>
+                        </div>
+
+                        <div class="program-card" onclick="openProgramModal('career')">
+                            <div class="program-icon">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <h3>Career Guidance</h3>
+                            <p>Comprehensive career counseling, mentorship programs, and job placement assistance to help individuals achieve their professional aspirations.</p>
+                            <div style="margin-top: 1rem;">
+                                <div style="display: inline-block; background: rgba(168, 85, 247, 0.1); color: #a855f7; padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.875rem; margin-right: 0.5rem;">Mentorship</div>
+                                <div style="display: inline-block; background: rgba(168, 85, 247, 0.1); color: #a855f7; padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.875rem; margin-right: 0.5rem;">Job Placement</div>
+                                <div style="display: inline-block; background: rgba(168, 85, 247, 0.1); color: #a855f7; padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.875rem;">Counseling</div>
+                            </div>
+                        </div>
+
+                        <div class="program-card" onclick="openProgramModal('welfare')">
+                            <div class="program-icon">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <h3>Welfare & Support</h3>
+                            <p>Emergency assistance, healthcare support, and basic needs provision for families facing challenging circumstances.</p>
+                            <div style="margin-top: 1rem;">
+                                <div style="display: inline-block; background: rgba(239, 68, 68, 0.1); color: #ef4444; padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.875rem; margin-right: 0.5rem;">Emergency Aid</div>
+                                <div style="display: inline-block; background: rgba(239, 68, 68, 0.1); color: #ef4444; padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.875rem; margin-right: 0.5rem;">Healthcare</div>
+                                <div style="display: inline-block; background: rgba(239, 68, 68, 0.1); color: #ef4444; padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.875rem;">Basic Needs</div>
+                            </div>
+                        </div>
+
+                        <div class="program-card" onclick="openProgramModal('youth')">
+                            <div class="program-icon">
+                                <i class="fas fa-child"></i>
+                            </div>
+                            <h3>Youth Empowerment</h3>
+                            <p>Special programs designed for young people, including leadership development, creative arts, and entrepreneurship training.</p>
+                            <div style="margin-top: 1rem;">
+                                <div style="display: inline-block; background: rgba(245, 158, 11, 0.1); color: #f59e0b; padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.875rem; margin-right: 0.5rem;">Leadership</div>
+                                <div style="display: inline-block; background: rgba(245, 158, 11, 0.1); color: #f59e0b; padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.875rem; margin-right: 0.5rem;">Arts</div>
+                                <div style="display: inline-block; background: rgba(245, 158, 11, 0.1); color: #f59e0b; padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.875rem;">Entrepreneurship</div>
+                            </div>
+                        </div>
+
+                        <div class="program-card" onclick="openProgramModal('women')">
+                            <div class="program-icon">
+                                <i class="fas fa-female"></i>
+                            </div>
+                            <h3>Women Empowerment</h3>
+                            <p>Dedicated programs focusing on women's education, economic empowerment, and leadership development in communities.</p>
+                            <div style="margin-top: 1rem;">
+                                <div style="display: inline-block; background: rgba(236, 72, 153, 0.1); color: #ec4899; padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.875rem; margin-right: 0.5rem;">Economic</div>
+                                <div style="display: inline-block; background: rgba(236, 72, 153, 0.1); color: #ec4899; padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.875rem; margin-right: 0.5rem;">Leadership</div>
+                                <div style="display: inline-block; background: rgba(236, 72, 153, 0.1); color: #ec4899; padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.875rem;">Education</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Program Statistics -->
+            <section class="section impact-section">
+                <div class="container">
+                    <div class="section-header">
+                        <h2>Program Impact</h2>
+                        <p>Measuring our success through meaningful outcomes and community transformation.</p>
+                    </div>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="150">0</div>
+                            <div class="stat-label">Active Programs</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="75">0</div>
+                            <div class="stat-label">Partner Organizations</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="12">0</div>
+                            <div class="stat-label">Years of Experience</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="98">0</div>
+                            <div class="stat-label">Satisfaction Rate %</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Join Us Page -->
+        <div class="page" id="join">
+            <section class="section" style="padding-top: 8rem;">
+                <div class="container">
+                    <div class="section-header">
+                        <h1>Join Our <span class="gradient-text">Mission</span></h1>
+                        <p>Be part of the change you want to see in the world. Together, we can transform communities through knowledge and growth.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="container">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start;">
+                        <div>
+                            <h2>Why Join Ilmefalah?</h2>
+                            <div style="margin: 2rem 0;">
+                                <div style="display: flex; align-items: start; margin-bottom: 1.5rem;">
+                                    <div style="width: 50px; height: 50px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; margin-right: 1rem; flex-shrink: 0;">
+                                        <i class="fas fa-heart"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Make a Real Impact</h4>
+                                        <p>Directly contribute to changing lives and building stronger communities through education and empowerment.</p>
+                                    </div>
+                                </div>
+                                <div style="display: flex; align-items: start; margin-bottom: 1.5rem;">
+                                    <div style="width: 50px; height: 50px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; margin-right: 1rem; flex-shrink: 0;">
+                                        <i class="fas fa-users"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Global Community</h4>
+                                        <p>Connect with like-minded individuals from around the world who share your passion for positive change.</p>
+                                    </div>
+                                </div>
+                                <div style="display: flex; align-items: start; margin-bottom: 1.5rem;">
+                                    <div style="width: 50px; height: 50px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; margin-right: 1rem; flex-shrink: 0;">
+                                        <i class="fas fa-graduation-cap"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Personal Growth</h4>
+                                        <p>Develop new skills, gain valuable experience, and grow personally while helping others achieve their potential.</p>
+                                    </div>
+                                </div>
+                                <div style="display: flex; align-items: start;">
+                                    <div style="width: 50px; height: 50px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; margin-right: 1rem; flex-shrink: 0;">
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Flexible Participation</h4>
+                                        <p>Choose how you want to contribute - from occasional volunteering to full-time commitment, every effort counts.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="background: white; padding: 2.5rem; border-radius: 20px; box-shadow: var(--shadow-medium);">
+                            <h3 style="margin-bottom: 2rem; text-align: center;">Join Our Team</h3>
+                            <form id="joinForm">
+                                <div class="form-group">
+                                    <label class="form-label">Full Name</label>
+                                    <input type="text" class="form-input" name="fullName" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label">Email Address</label>
+                                    <input type="email" class="form-input" name="email" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label">Phone Number</label>
+                                    <input type="tel" class="form-input" name="phone" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label">Country</label>
+                                    <input type="text" class="form-input" name="country" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label">How would you like to contribute?</label>
+                                    <select class="form-input" name="role" required>
+                                        <option value="">Select a role</option>
+                                        <option value="volunteer">Volunteer</option>
+                                        <option value="educator">Educator/Tutor</option>
+                                        <option value="mentor">Mentor</option>
+                                        <option value="coordinator">Program Coordinator</option>
+                                        <option value="fundraiser">Fundraiser</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label">Tell us about your background and motivation</label>
+                                    <textarea class="form-input form-textarea" name="motivation" placeholder="Share your experience, skills, and why you want to join Ilmefalah..." required></textarea>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label style="display: flex; align-items: center; cursor: pointer;">
+                                        <input type="checkbox" name="newsletter" style="margin-right: 0.5rem;">
+                                        I would like to receive updates about Ilmefalah's programs and impact
+                                    </label>
+                                </div>
+                                
+                                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">
+                                    <i class="fas fa-paper-plane"></i>
+                                    <span style="margin-left: 0.5rem;">Submit Application</span>
+                                </button>
+                            </form>
+                        </div>
+                </div>
+            </section>
+
+            <!-- Ways to Get Involved -->
+            <section class="section" style="background: var(--bg-light);">
+                <div class="container">
+                    <div class="section-header">
+                        <h2>Ways to <span class="gradient-text">Get Involved</span></h2>
+                        <p>There are many ways to support our mission and make a difference in communities worldwide.</p>
+                    </div>
+                    <div class="programs-grid">
+                        <div class="program-card">
+                            <div class="program-icon">
+                                <i class="fas fa-hands-helping"></i>
+                            </div>
+                            <h3>Volunteer</h3>
+                            <p>Share your time and skills directly with our programs. From teaching to mentoring, your contribution matters.</p>
+                            <a href="#" class="btn btn-primary" style="margin-top: 1rem; padding: 0.75rem 1.5rem;">Learn More</a>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-icon">
+                                <i class="fas fa-donate"></i>
+                            </div>
+                            <h3>Donate</h3>
+                            <p>Your financial support helps us expand our reach and create more opportunities for those in need.</p>
+                            <a href="#" class="btn btn-primary" style="margin-top: 1rem; padding: 0.75rem 1.5rem;">Donate Now</a>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-icon">
+                                <i class="fas fa-handshake"></i>
+                            </div>
+                            <h3>Partner</h3>
+                            <p>Join us as a corporate or organizational partner to amplify our impact through collaborative initiatives.</p>
+                            <a href="#" class="btn btn-primary" style="margin-top: 1rem; padding: 0.75rem 1.5rem;">Partner With Us</a>
+                        </div>
+                        <div class="program-card">
+                            <div class="program-icon">
+                                <i class="fas fa-bullhorn"></i>
+                            </div>
+                            <h3>Advocate</h3>
+                            <p>Help spread awareness about our mission and the importance of education in community development.</p>
+                            <a href="#" class="btn btn-primary" style="margin-top: 1rem; padding: 0.75rem 1.5rem;">Become an Advocate</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Contact Page -->
+        <div class="page" id="contact">
+            <section class="section" style="padding-top: 8rem;">
+                <div class="container">
+                    <div class="section-header">
+                        <h1>Contact <span class="gradient-text">Us</span></h1>
+                        <p>Get in touch with us to learn more about our programs, partnerships, or how you can get involved.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="container">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem;">
+                        <div>
+                            <h2>Get In Touch</h2>
+                            <p style="margin-bottom: 2rem;">We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+                            
+                            <div style="margin-bottom: 2rem;">
+                                <div style="display: flex; align-items: center; margin-bottom: 1.5rem;">
+                                    <div style="width: 50px; height: 50px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; margin-right: 1rem;">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Our Office</h4>
+                                        <p>123 Education Street, Knowledge City, KC 12345</p>
+                                    </div>
+                                </div>
+                                <div style="display: flex; align-items: center; margin-bottom: 1.5rem;">
+                                    <div style="width: 50px; height: 50px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; margin-right: 1rem;">
+                                        <i class="fas fa-phone"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Phone</h4>
+                                        <p>+1 (555) 123-4567</p>
+                                    </div>
+                                </div>
+                                <div style="display: flex; align-items: center;">
+                                    <div style="width: 50px; height: 50px; background: var(--gradient-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; margin-right: 1rem;">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Email</h4>
+                                        <p>info@ilmefalah.org</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <h4>Follow Us</h4>
+                                <div class="social-links">
+                                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                                    <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                                    <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div style="background: white; padding: 2.5rem; border-radius: 20px; box-shadow: var(--shadow-medium);">
+                            <h3 style="margin-bottom: 2rem;">Send Us a Message</h3>
+                            <form id="contactForm">
+                                <div class="form-group">
+                                    <label class="form-label">Full Name</label>
+                                    <input type="text" class="form-input" name="fullName" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label">Email Address</label>
+                                    <input type="email" class="form-input" name="email" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label">Subject</label>
+                                    <input type="text" class="form-input" name="subject" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="form-label">Message</label>
+                                    <textarea class="form-input form-textarea" name="message" placeholder="How can we help you?" required></textarea>
+                                </div>
+                                
+                                <button type="submit" class="btn btn-primary" style="width: 100%;">
+                                    <i class="fas fa-paper-plane"></i>
+                                    <span style="margin-left: 0.5rem;">Send Message</span>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Map Section -->
+            <section class="section" style="padding-top: 0;">
+                <div class="container">
+                    <div style="background: var(--bg-light); border-radius: 20px; padding: 2rem; text-align: center;">
+                        <h3>Visit Our Office</h3>
+                        <p style="margin-bottom: 2rem;">Come see us in person to learn more about our work and how you can get involved.</p>
+                        <div style="height: 300px; background: var(--border-light); border-radius: 10px; display: flex; align-items: center; justify-content: center;">
+                            <i class="fas fa-map" style="font-size: 3rem; color: var(--text-light);"></i>
+                            <span style="margin-left: 1rem; color: var(--text-light);">Interactive Map Coming Soon</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="#" class="logo" style="color: white; margin-bottom: 1rem; display: inline-block;">
+                        <div class="logo-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        Ilmefalah
+                    </a>
+                    <p style="color: rgba(255, 255, 255, 0.7);">Empowering communities through knowledge and growth since 2018.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" onclick="showPage('home')">Home</a></li>
+                        <li><a href="#" onclick="showPage('about')">About Us</a></li>
+                        <li><a href="#" onclick="showPage('programs')">Our Programs</a></li>
+                        <li><a href="#" onclick="showPage('join')">Get Involved</a></li>
+                        <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Our Programs</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Educational Support</a></li>
+                        <li><a href="#">Community Development</a></li>
+                        <li><a href="#">Career Guidance</a></li>
+                        <li><a href="#">Welfare & Support</a></li>
+                        <li><a href="#">Youth Empowerment</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt" style="margin-right: 0.5rem;"></i> 123 Education Street, Knowledge City</li>
+                        <li><i class="fas fa-phone" style="margin-right: 0.5rem;"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope" style="margin-right: 0.5rem;"></i> info@ilmefalah.org</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Ilmefalah. All rights reserved. | <a href="#" style="color: rgba(255, 255, 255, 0.7);">Privacy Policy</a> | <a href="#" style="color: rgba(255, 255, 255, 0.7);">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Program Modals -->
+    <div class="modal" id="programModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">Program Details</h3>
+                <button class="modal-close" onclick="closeProgramModal()">&times;</button>
+            </div>
+            <div id="modalContent">
+                <!-- Modal content will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Page Navigation
+        function showPage(pageId) {
+            // Hide all pages
+            document.querySelectorAll('.page').forEach(page => {
+                page.classList.remove('active');
+            });
+            
+            // Show selected page
+            document.getElementById(pageId).classList.add('active');
+            
+            // Update active nav link
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.remove('active');
+            });
+            
+            event.target.classList.add('active');
+            
+            // Scroll to top
+            window.scrollTo(0, 0);
+        }
+
+        // Mobile Menu Toggle
+        document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+            document.getElementById('navLinks').classList.toggle('active');
+        });
+
+        // Loading Screen
+        window.addEventListener('load', function() {
+            setTimeout(function() {
+                document.getElementById('loading').classList.add('hidden');
+            }, 1000);
+        });
+
+        // Counter Animation
+        function animateCounter(element, target, duration) {
+            let start = 0;
+            const increment = target / (duration / 16); // 60fps
+            const timer = setInterval(() => {
+                start += increment;
+                if (start >= target) {
+                    element.textContent = target;
+                    clearInterval(timer);
+                } else {
+                    element.textContent = Math.floor(start);
+                }
+            }, 16);
+        }
+
+        // Initialize counters when they come into view
+        function initCounters() {
+            const counters = document.querySelectorAll('.stat-number');
+            counters.forEach(counter => {
+                const target = parseInt(counter.getAttribute('data-target'));
+                animateCounter(counter, target, 2000);
+            });
+        }
+
+        // Testimonial Slider
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.testimonial-item');
+        const dots = document.querySelectorAll('.control-dot');
+        
+        function goToSlide(n) {
+            currentSlide = n;
+            updateSlider();
+        }
+        
+        function updateSlider() {
+            const track = document.getElementById('testimonialTrack');
+            track.style.transform = `translateX(-${currentSlide * 100}%)`;
+            
+            dots.forEach((dot, index) => {
+                dot.classList.toggle('active', index === currentSlide);
+            });
+        }
+        
+        // Auto-advance testimonials
+        setInterval(() => {
+            currentSlide = (currentSlide + 1) % slides.length;
+            updateSlider();
+        }, 5000);
+
+        // Form Handling
+        document.getElementById('joinForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your interest in joining Ilmefalah! We will review your application and contact you soon.');
+            this.reset();
+        });
+        
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you as soon as possible.');
+            this.reset();
+        });
+
+        // Program Modals
+        function openProgramModal(program) {
+            const modal = document.getElementById('programModal');
+            const title = document.getElementById('modalTitle');
+            const content = document.getElementById('modalContent');
+            
+            const programs = {
+                education: {
+                    title: 'Educational Support Program',
+                    content: `
+                        <h4>Program Overview</h4>
+                        <p>Our Educational Support Program provides comprehensive learning opportunities for students of all ages. We focus on removing barriers to education and creating pathways to success.</p>
+                        
+                        <h4>Key Components</h4>
+                        <ul>
+                            <li>Scholarships for underprivileged students</li>
+                            <li>After-school tutoring and mentoring</li>
+                            <li>Educational resources and materials</li>
+                            <li>Digital literacy programs</li>
+                            <li>College and career preparation</li>
+                        </ul>
+                        
+                        <h4>Impact</h4>
+                        <p>Since 2018, we've supported over 5,000 students with scholarships and educational resources, resulting in a 95% success rate in academic improvement.</p>
+                        
+                        <div style="margin-top: 2rem;">
+                            <a href="#" class="btn btn-primary" onclick="showPage('join')">Get Involved</a>
+                        </div>
+                    `
+                },
+                community: {
+                    title: 'Community Development Program',
+                    content: `
+                        <h4>Program Overview</h4>
+                        <p>Our Community Development Program focuses on building sustainable, empowered communities through skill development and collaborative initiatives.</p>
+                        
+                        <h4>Key Components</h4>
+                        <ul>
+                            <li>Skill development workshops</li>
+                            <li>Leadership training programs</li>
+                            <li>Community infrastructure projects</li>
+                            <li>Environmental sustainability initiatives</li>
+                            <li>Cultural preservation activities</li>
+                        </ul>
+                        
+                        <h4>Impact</h4>
+                        <p>We've reached over 250 communities worldwide, with 85% reporting improved economic conditions and community cohesion.</p>
+                        
+                        <div style="margin-top: 2rem;">
+                            <a href="#" class="btn btn-primary" onclick="showPage('join')">Get Involved</a>
+                        </div>
+                    `
+                },
+                // Add other programs similarly
+                career: {
+                    title: 'Career Guidance Program',
+                    content: `
+                        <h4>Program Overview</h4>
+                        <p>Our Career Guidance Program helps individuals navigate their professional journeys with confidence and clarity.</p>
+                        
+                        <h4>Key Components</h4>
+                        <ul>
+                            <li>Career counseling and assessment</li>
+                            <li>Mentorship matching</li>
+                            <li>Job placement assistance</li>
+                            <li>Professional development workshops</li>
+                            <li>Networking opportunities</li>
+                        </ul>
+                        
+                        <div style="margin-top: 2rem;">
+                            <a href="#" class="btn btn-primary" onclick="showPage('join')">Get Involved</a>
+                        </div>
+                    `
+                },
+                welfare: {
+                    title: 'Welfare & Support Program',
+                    content: `
+                        <h4>Program Overview</h4>
+                        <p>Our Welfare & Support Program provides essential assistance to families and individuals facing challenging circumstances.</p>
+                        
+                        <h4>Key Components</h4>
+                        <ul>
+                            <li>Emergency financial assistance</li>
+                            <li>Healthcare support services</li>
+                            <li>Basic needs provision</li>
+                            <li>Crisis counseling</li>
+                            <li>Disaster relief efforts</li>
+                        </ul>
+                        
+                        <div style="margin-top: 2rem;">
+                            <a href="#" class="btn btn-primary" onclick="showPage('join')">Get Involved</a>
+                        </div>
+                    `
+                }
+            };
+            
+            if (programs[program]) {
+                title.textContent = programs[program].title;
+                content.innerHTML = programs[program].content;
+                modal.classList.add('active');
+            }
+        }
+        
+        function closeProgramModal() {
+            document.getElementById('programModal').classList.remove('active');
+        }
+
+        // Close modal when clicking outside
+        document.getElementById('programModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeProgramModal();
+            }
+        });
+
+        // Initialize counters when page loads
+        window.addEventListener('load', function() {
+            // Wait for loading screen to disappear
+            setTimeout(initCounters, 1200);
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('.header');
+            if (window.scrollY > 100) {
+                header.style.padding = '0.5rem 0';
+                header.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.1)';
+            } else {
+                header.style.padding = '1rem 0';
+                header.style.boxShadow = '0 2px 20px rgba(0, 0, 0, 0.1)';
+            }
+        });
+    </script>
+</body>
+</html>
